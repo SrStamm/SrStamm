@@ -44,6 +44,7 @@
 
 ###  Logros
 - **1er lugar – Devathon 2025** (evento global, 3 semanas, equipo internacional)
+- Curso Full-Stack Web Developer TwoFold
 
 ---
 
@@ -58,7 +59,6 @@ Inglés:      ██████████░░░░░░░░░░ (Téc
 
 ### Actualmente
 
-- Tecnicatura de Programación UTN - en progreso
-- Curso Full-Stack Web Developer (en progreso)
+- Tecnicatura de Programación UTN - 2 año en progreso
 - Mejorando inglés técnico (conversación)
 - Abierto a oportunidades como **Backend Developer**
